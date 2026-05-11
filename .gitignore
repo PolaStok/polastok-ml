@@ -20,10 +20,10 @@ env/
 *.ipynb_checkpoints
 
 # Data (jangan push data mentah ke GitHub)
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+# data/raw/*
+# data/processed/*
+# !data/raw/.gitkeep
+# !data/processed/.gitkeep
 
 # Model binary (ukuran besar, gunakan Git LFS jika perlu)
 models/*.pkl
