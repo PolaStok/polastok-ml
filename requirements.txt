@@ -1,10 +1,18 @@
-pandas==2.2.2
-numpy==1.26.4
+# Core API
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+
+# ML
 scikit-learn==1.5.0
-statsmodels==0.14.2
-prophet==1.1.5
-matplotlib==3.9.0
-seaborn==0.13.2
 joblib==1.4.2
-jupyter==1.0.0
-ipykernel==6.29.4
+numpy==1.26.4
+pandas==2.2.2
+
+# Deep Learning — diinstall terpisah agar lebih kecil
+# Jika tidak menggunakan LSTM, bisa dihapus untuk memperkecil image
+tensorflow-cpu==2.16.1
+
+# Testing
+pytest==8.2.2
+httpx==0.27.0

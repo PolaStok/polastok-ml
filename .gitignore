@@ -1,45 +1,30 @@
 # Python
 __pycache__/
-*.py[cod]
+*.pyc
 *.pyo
-*.pyd
-.Python
-*.egg
-*.egg-info/
-dist/
-build/
-.eggs/
-
-# Virtual Environment
+.venv/
 venv/
 env/
-.venv/
 
-# Jupyter Notebook
-.ipynb_checkpoints/
-*.ipynb_checkpoints
-
-# Data (jangan push data mentah ke GitHub)
-# data/raw/*
-# data/processed/*
-# !data/raw/.gitkeep
-# !data/processed/.gitkeep
-
-# Model binary (ukuran besar, gunakan Git LFS jika perlu)
+# Model files — terlalu besar untuk Git, download manual dari Drive
 models/*.pkl
 models/*.joblib
+models/*.keras
 models/*.h5
-!models/.gitkeep
+models/historical_data.csv
 
-# Environment variables
+# Environment
 .env
 .env.local
 
 # IDE
 .vscode/
 .idea/
-*.swp
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Test cache
+.pytest_cache/
+.coverage
